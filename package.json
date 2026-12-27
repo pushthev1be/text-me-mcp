@@ -1,0 +1,21 @@
+{
+  "name": "text-me-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node server.js",
+    "telegram-id": "node --env-file=.env telegram-id.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "description": "MCP server that lets Claude text your own phone through Twilio, Sent, Telnyx, Plivo, Vonage, Termii, textbee or Telegram",
+  "license": "MIT"
+}
